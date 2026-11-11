@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="834" viewBox="0 0 1220 834" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">
+<title>The weekly watch</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2430"/></marker>
+  <marker id="arrm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d6675"/></marker>
+</defs>
+<rect width="1220" height="834" fill="#ffffff"/>
+<text x="40" y="50" font-size="24" fill="#1f2430" text-anchor="start" font-weight="600">The weekly watch</text>
+<text x="40" y="78" font-size="15" fill="#5d6675" text-anchor="start" font-weight="400">Friday 07:30 UTC. Serious news about something in use becomes an alert note for a person.</text>
+<line x1="150" y1="182" x2="150" y2="770" stroke="#aab1bd" stroke-width="1.5" stroke-dasharray="3 5"/>
+<rect x="52" y="120" width="196" height="62" rx="12" fill="#6b46c1"/>
+<text x="150" y="147" font-size="16" fill="#fff" text-anchor="middle" font-weight="600">radar-scout watch</text>
+<text x="150" y="167" font-size="12.5" fill="#ffffffd9" text-anchor="middle" font-weight="400">Railway cron</text>
+<line x1="380" y1="182" x2="380" y2="770" stroke="#aab1bd" stroke-width="1.5" stroke-dasharray="3 5"/>
+<rect x="282" y="120" width="196" height="62" rx="12" fill="#2f6fb0"/>
+<text x="380" y="147" font-size="16" fill="#fff" text-anchor="middle" font-weight="600">Floe</text>
+<text x="380" y="167" font-size="12.5" fill="#ffffffd9" text-anchor="middle" font-weight="400">architecture model</text>
+<line x1="610" y1="182" x2="610" y2="770" stroke="#aab1bd" stroke-width="1.5" stroke-dasharray="3 5"/>
+<rect x="512" y="120" width="196" height="62" rx="12" fill="#b26b12"/>
+<text x="610" y="147" font-size="16" fill="#fff" text-anchor="middle" font-weight="600">Longview</text>
+<text x="610" y="167" font-size="12.5" fill="#ffffffd9" text-anchor="middle" font-weight="400">evidence</text>
+<line x1="840" y1="182" x2="840" y2="770" stroke="#aab1bd" stroke-width="1.5" stroke-dasharray="3 5"/>
+<rect x="742" y="120" width="196" height="62" rx="12" fill="#c15f3c"/>
+<text x="840" y="147" font-size="16" fill="#fff" text-anchor="middle" font-weight="600">Claude</text>
+<text x="840" y="167" font-size="12.5" fill="#ffffffd9" text-anchor="middle" font-weight="400">optional advisor, via the gateway</text>
+<line x1="1070" y1="182" x2="1070" y2="770" stroke="#aab1bd" stroke-width="1.5" stroke-dasharray="3 5"/>
+<rect x="972" y="120" width="196" height="62" rx="12" fill="#2f855a"/>
+<text x="1070" y="147" font-size="16" fill="#fff" text-anchor="middle" font-weight="600">DO Notes</text>
+<text x="1070" y="167" font-size="12.5" fill="#ffffffd9" text-anchor="middle" font-weight="400">alerts + ledger</text>
+<text x="265" y="222" font-size="13.5" fill="#1f2430" text-anchor="middle" font-weight="400">which technologies are in use, and where</text>
+<line x1="156" y1="231" x2="374" y2="231" stroke="#1f2430" stroke-width="1.7" marker-end="url(#arr)"/>
+<text x="610" y="264" font-size="13.5" fill="#1f2430" text-anchor="middle" font-weight="400">read the ledger of events already raised</text>
+<line x1="156" y1="273" x2="1064" y2="273" stroke="#1f2430" stroke-width="1.7" marker-end="url(#arr)"/>
+<rect x="40" y="306" width="1140" height="192" rx="10" fill="#6b46c1" fill-opacity="0.04" stroke="#6b46c1" stroke-opacity="0.5" stroke-dasharray="5 4"/><rect x="40" y="306" width="223.6" height="24" rx="6" fill="#6b46c1"/><text x="52" y="323" font-size="13" fill="#fff" text-anchor="start" font-weight="600">for each technology in use</text>
+<text x="380" y="352" font-size="13.5" fill="#1f2430" text-anchor="middle" font-weight="400">dossier + two searches over the last 8 days</text>
+<line x1="156" y1="361" x2="604" y2="361" stroke="#1f2430" stroke-width="1.7" marker-end="url(#arr)"/>
+<text x="380" y="394" font-size="13.5" fill="#5d6675" text-anchor="middle" font-weight="400">events</text>
+<line x1="604" y1="403" x2="156" y2="403" stroke="#5d6675" stroke-width="1.7" stroke-dasharray="6 4" marker-end="url(#arrm)"/>
+<path d="M150,436 h38 v26 h-34" fill="none" stroke="#1f2430" stroke-width="1.6" marker-end="url(#arr)"/><text x="198" y="442" font-size="13.5" fill="#1f2430" text-anchor="start" font-weight="400">triage in code: the warning is in a sentence that names</text>
+<text x="198" y="460" font-size="13.5" fill="#1f2430" text-anchor="start" font-weight="400">it, significance ≥ 0.5, and it's not in the ledger</text>
+<rect x="40" y="514" width="1140" height="234" rx="10" fill="#6b46c1" fill-opacity="0.04" stroke="#6b46c1" stroke-opacity="0.5" stroke-dasharray="5 4"/><rect x="40" y="514" width="162.79999999999998" height="24" rx="6" fill="#6b46c1"/><text x="52" y="531" font-size="13" fill="#fff" text-anchor="start" font-weight="600">for each new alert</text>
+<text x="495" y="560" font-size="13.5" fill="#1f2430" text-anchor="middle" font-weight="400">the events + affected systems:</text>
+<text x="495" y="578" font-size="13.5" fill="#1f2430" text-anchor="middle" font-weight="400">suggest an action</text>
+<line x1="156" y1="587" x2="834" y2="587" stroke="#1f2430" stroke-width="1.7" marker-end="url(#arr)"/>
+<text x="495" y="620" font-size="13.5" fill="#5d6675" text-anchor="middle" font-weight="400">suggested action (checked; standard</text>
+<text x="495" y="638" font-size="13.5" fill="#5d6675" text-anchor="middle" font-weight="400">wording if it doesn't hold up)</text>
+<line x1="834" y1="647" x2="156" y2="647" stroke="#5d6675" stroke-width="1.7" stroke-dasharray="6 4" marker-end="url(#arrm)"/>
+<text x="610" y="680" font-size="13.5" fill="#1f2430" text-anchor="middle" font-weight="400">alert note: what happened, affected systems,</text>
+<text x="610" y="698" font-size="13.5" fill="#1f2430" text-anchor="middle" font-weight="400">Approve boxes; append to the ledger</text>
+<line x1="156" y1="707" x2="1064" y2="707" stroke="#1f2430" stroke-width="1.7" marker-end="url(#arr)"/>
+<text x="40" y="808" font-size="13.5" fill="#5d6675" text-anchor="start" font-weight="400">The model only words the advice. Which news counts is decided by code, the same way every time.</text>
+</svg>

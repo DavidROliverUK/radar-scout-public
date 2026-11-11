@@ -1,0 +1,9 @@
+node_modules/
+out/
+.env
+
+# Local secrets
+render.key*
+*.key
+*.key.*
+.DS_Store

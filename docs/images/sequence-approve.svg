@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="812" viewBox="0 0 1220 812" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">
+<title>Approving a change</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2430"/></marker>
+  <marker id="arrm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d6675"/></marker>
+</defs>
+<rect width="1220" height="812" fill="#ffffff"/>
+<text x="40" y="50" font-size="24" fill="#1f2430" text-anchor="start" font-weight="600">Approving a change</text>
+<text x="40" y="78" font-size="15" fill="#5d6675" text-anchor="start" font-weight="400">Only a person starts this. apply reads the ticks; it never decides anything itself.</text>
+<line x1="150" y1="182" x2="150" y2="748" stroke="#aab1bd" stroke-width="1.5" stroke-dasharray="3 5"/>
+<rect x="52" y="120" width="196" height="62" rx="12" fill="#1f2430"/>
+<text x="150" y="147" font-size="16" fill="#fff" text-anchor="middle" font-weight="600">Architect</text>
+<text x="150" y="167" font-size="12.5" fill="#ffffffd9" text-anchor="middle" font-weight="400">a person</text>
+<line x1="380" y1="182" x2="380" y2="748" stroke="#aab1bd" stroke-width="1.5" stroke-dasharray="3 5"/>
+<rect x="282" y="120" width="196" height="62" rx="12" fill="#4a5568"/>
+<text x="380" y="147" font-size="16" fill="#fff" text-anchor="middle" font-weight="600">Radar site</text>
+<text x="380" y="167" font-size="12.5" fill="#ffffffd9" text-anchor="middle" font-weight="400">the evidence</text>
+<line x1="610" y1="182" x2="610" y2="748" stroke="#aab1bd" stroke-width="1.5" stroke-dasharray="3 5"/>
+<rect x="512" y="120" width="196" height="62" rx="12" fill="#2f855a"/>
+<text x="610" y="147" font-size="16" fill="#fff" text-anchor="middle" font-weight="600">DO Notes</text>
+<text x="610" y="167" font-size="12.5" fill="#ffffffd9" text-anchor="middle" font-weight="400">review note</text>
+<line x1="840" y1="182" x2="840" y2="748" stroke="#aab1bd" stroke-width="1.5" stroke-dasharray="3 5"/>
+<rect x="742" y="120" width="196" height="62" rx="12" fill="#6b46c1"/>
+<text x="840" y="147" font-size="16" fill="#fff" text-anchor="middle" font-weight="600">radar-scout apply</text>
+<text x="840" y="167" font-size="12.5" fill="#ffffffd9" text-anchor="middle" font-weight="400">run by hand</text>
+<line x1="1070" y1="182" x2="1070" y2="748" stroke="#aab1bd" stroke-width="1.5" stroke-dasharray="3 5"/>
+<rect x="972" y="120" width="196" height="62" rx="12" fill="#2f6fb0"/>
+<text x="1070" y="147" font-size="16" fill="#fff" text-anchor="middle" font-weight="600">Floe</text>
+<text x="1070" y="167" font-size="12.5" fill="#ffffffd9" text-anchor="middle" font-weight="400">architecture model</text>
+<text x="265" y="222" font-size="13.5" fill="#1f2430" text-anchor="middle" font-weight="400">open Why: reasons, confidence,</text>
+<text x="265" y="240" font-size="13.5" fill="#1f2430" text-anchor="middle" font-weight="400">every source with its link</text>
+<line x1="156" y1="249" x2="374" y2="249" stroke="#1f2430" stroke-width="1.7" marker-end="url(#arr)"/>
+<text x="380" y="282" font-size="13.5" fill="#1f2430" text-anchor="middle" font-weight="400">change the ring if needed;</text>
+<text x="380" y="300" font-size="13.5" fill="#1f2430" text-anchor="middle" font-weight="400">tick Approve</text>
+<line x1="156" y1="309" x2="604" y2="309" stroke="#1f2430" stroke-width="1.7" marker-end="url(#arr)"/>
+<text x="495" y="342" font-size="13.5" fill="#1f2430" text-anchor="middle" font-weight="400">apply &lt;review note&gt;</text>
+<line x1="156" y1="351" x2="834" y2="351" stroke="#1f2430" stroke-width="1.7" marker-end="url(#arr)"/>
+<text x="725" y="384" font-size="13.5" fill="#1f2430" text-anchor="middle" font-weight="400">read the ticked, unapplied lines</text>
+<line x1="834" y1="393" x2="616" y2="393" stroke="#1f2430" stroke-width="1.7" marker-end="url(#arr)"/>
+<rect x="40" y="426" width="1140" height="258" rx="10" fill="#6b46c1" fill-opacity="0.04" stroke="#6b46c1" stroke-opacity="0.5" stroke-dasharray="5 4"/><rect x="40" y="426" width="193.2" height="24" rx="6" fill="#6b46c1"/><text x="52" y="443" font-size="13" fill="#fff" text-anchor="start" font-weight="600">for each ticked change</text>
+<text x="955" y="472" font-size="13.5" fill="#1f2430" text-anchor="middle" font-weight="400">set the ring on the landscape's radar</text>
+<line x1="846" y1="481" x2="1064" y2="481" stroke="#1f2430" stroke-width="1.7" marker-end="url(#arr)"/>
+<text x="955" y="514" font-size="13.5" fill="#1f2430" text-anchor="middle" font-weight="400">decision record, linked to every</text>
+<text x="955" y="532" font-size="13.5" fill="#1f2430" text-anchor="middle" font-weight="400">system that uses the technology</text>
+<line x1="846" y1="541" x2="1064" y2="541" stroke="#1f2430" stroke-width="1.7" marker-end="url(#arr)"/>
+<text x="955" y="574" font-size="13.5" fill="#5d6675" text-anchor="middle" font-weight="400">decision number</text>
+<line x1="1064" y1="583" x2="846" y2="583" stroke="#5d6675" stroke-width="1.7" stroke-dasharray="6 4" marker-end="url(#arrm)"/>
+<text x="725" y="616" font-size="13.5" fill="#1f2430" text-anchor="middle" font-weight="400">mark the line applied; add it</text>
+<text x="725" y="634" font-size="13.5" fill="#1f2430" text-anchor="middle" font-weight="400">to the technology's history</text>
+<line x1="834" y1="643" x2="616" y2="643" stroke="#1f2430" stroke-width="1.7" marker-end="url(#arr)"/>
+<text x="725" y="700" font-size="13.5" fill="#1f2430" text-anchor="middle" font-weight="400">review status: applied / partly applied</text>
+<line x1="834" y1="709" x2="616" y2="709" stroke="#1f2430" stroke-width="1.7" marker-end="url(#arr)"/>
+<text x="40" y="786" font-size="13.5" fill="#5d6675" text-anchor="start" font-weight="400">Safe to run again: lines already applied are skipped. Unticked boxes change nothing.</text>
+</svg>

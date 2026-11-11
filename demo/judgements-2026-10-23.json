@@ -1,0 +1,438 @@
+[
+  {
+    "technology": "A2A",
+    "assessment": {
+      "relevant": true,
+      "quadrant": "standards",
+      "ring": "trial",
+      "confidence": "medium",
+      "headline": "A2A reached 1.0 in March and is already carrying live traffic in the tool gateway, so assess no longer describes how we use it.",
+      "rationale": "The 1.0.0 release (with breaking changes settled) and a 1.0.1 follow-up show the spec has stabilised, and OpenTelemetry's GenAI conventions now include A2A reference scenarios, so it can be traced like the rest of the platform. There is a credible counter-view that A2A and MCP are often the wrong tool for agent-to-agent communication, which argues for trial rather than adopt.",
+      "citations": [
+        { "eventId": 25466, "why": "1.0.0 released, breaking changes settled" },
+        { "eventId": 25490, "why": "1.0.1 follow-up release" },
+        { "eventId": 25582, "why": "OpenTelemetry GenAI conventions add A2A scenarios" },
+        { "eventId": 8808, "why": "counter-view: often not the right pattern" }
+      ],
+      "watch": "Adoption by a second major vendor platform, or a 1.x release that breaks compatibility."
+    },
+    "searches": []
+  },
+  {
+    "technology": "Amazon Bedrock",
+    "assessment": {
+      "relevant": true,
+      "quadrant": "platforms",
+      "ring": "adopt",
+      "confidence": "medium",
+      "headline": "Bedrock stays the default model gateway; recent news is about new capabilities, not problems.",
+      "rationale": "Longview's recent Bedrock events are additions (tool search, X.509 identity for agents) rather than incidents or retirements. Nothing suggests moving off it.",
+      "citations": [
+        { "eventId": 35617, "why": "tool search tool available" },
+        { "eventId": 37620, "why": "X.509 PKI identity for agents on AWS" }
+      ],
+      "watch": "Lag between new Claude model releases and their availability on Bedrock."
+    },
+    "searches": []
+  },
+  {
+    "technology": "Azure OpenAI",
+    "assessment": {
+      "relevant": true,
+      "quadrant": "platforms",
+      "ring": "hold",
+      "confidence": "low",
+      "headline": "Only the deprecated FAQ bot uses it, so it belongs in hold, but Longview has no events on Azure OpenAI to support placing it.",
+      "rationale": "The usage alone argues for hold: nothing new should be built on it while the FAQ bot is wound down. Longview knows the name but holds no events, so this is a judgement from the model, not from evidence.",
+      "citations": [],
+      "watch": "Any Azure OpenAI pricing, region or model-retirement news."
+    },
+    "searches": []
+  },
+  {
+    "technology": "Claude Agent SDK",
+    "assessment": {
+      "relevant": true,
+      "quadrant": "frameworks",
+      "ring": "trial",
+      "confidence": "medium",
+      "headline": "The agent workbench already runs on it; enter it at trial while we build confidence.",
+      "rationale": "Anthropic has published guidance on long-running agent harnesses and new use-case guides this month, and partners are building on it for regulated industries. It is live in one place, so trial fits better than assess.",
+      "citations": [
+        { "eventId": 35578, "why": "guidance on harnesses for long-running agents" },
+        { "eventId": 38159, "why": "new use-case guides (October 2026)" },
+        { "eventId": 3446, "why": "used for agents in regulated industries" }
+      ],
+      "watch": "Breaking changes between SDK versions; how it compares with the OpenAI Agents SDK in the same workbench."
+    },
+    "searches": []
+  },
+  {
+    "technology": "Claude Haiku 5.5",
+    "assessment": {
+      "relevant": true,
+      "quadrant": "models",
+      "ring": "trial",
+      "confidence": "high",
+      "headline": "Strong early reviews, but it is only two weeks old: keep it in trial for the triage classifier.",
+      "rationale": "Released on 7 October, with early coverage putting it ahead of competitors at the same price and Anthropic publishing prompting and latency guides. That is promising, but two weeks is too short to make it the default.",
+      "citations": [
+        { "eventId": 28568, "why": "released 7 October 2026" },
+        { "eventId": 29356, "why": "early comparison favours it at the same price" },
+        { "eventId": 38878, "why": "Anthropic's prompting guide" }
+      ],
+      "watch": "Three months of triage accuracy and latency in production; move to adopt if it holds."
+    },
+    "searches": []
+  },
+  {
+    "technology": "Claude Sonnet 4.6",
+    "assessment": {
+      "relevant": true,
+      "quadrant": "models",
+      "ring": "hold",
+      "confidence": "high",
+      "headline": "Two newer Sonnets have shipped since 4.6 (5 in June, 5.5 in September), so stop starting new work on it.",
+      "rationale": "Sonnet 5 arrived on 30 June and Sonnet 5.5 on 28 September, and the conversation planner already uses 5.5. The model gateway's default should follow. Longview has no deprecation date for 4.6 yet, so hold, not retire.",
+      "citations": [
+        { "eventId": 4765, "why": "Claude Sonnet 5 released (June 2026)" },
+        { "eventId": 19717, "why": "Claude Sonnet 5.5 released (September 2026)" }
+      ],
+      "watch": "Anthropic's deprecation notice for Sonnet 4.6; that makes it retire."
+    },
+    "searches": ["dossier: Claude Sonnet 5", "dossier: Claude Sonnet 5.5"]
+  },
+  {
+    "technology": "Claude Sonnet 5.5",
+    "assessment": {
+      "relevant": true,
+      "quadrant": "models",
+      "ring": "trial",
+      "confidence": "medium",
+      "headline": "Already live in the conversation planner but not on the radar: put it in trial.",
+      "rationale": "Released on 28 September and positioned as a fast, highly capable alternative to Opus 5.5. It is about a month old, so trial rather than adopt, even though it is in live use.",
+      "citations": [
+        { "eventId": 19717, "why": "released 28 September 2026" },
+        { "eventId": 35719, "why": "positioned as a fast, capable alternative to Opus 5.5" }
+      ],
+      "watch": "Planner quality against the evaluation set; the 4.6 → 5.5 migration in the model gateway."
+    },
+    "searches": []
+  },
+  {
+    "technology": "Cohere Rerank",
+    "assessment": {
+      "relevant": true,
+      "quadrant": "tools & techniques",
+      "ring": "trial",
+      "confidence": "low",
+      "headline": "Live in knowledge retrieval but missing from the radar; enter it at trial, though Longview has almost nothing recent on it.",
+      "rationale": "The only Longview event is its 2023 launch. Live use is the main reason to record it at all; the evidence says nothing about how it compares with rerankers today.",
+      "citations": [{ "eventId": 11207, "why": "what it is (2023 launch)" }],
+      "watch": "Newer rerankers, or retrieval quality numbers from our own evaluation."
+    },
+    "searches": []
+  },
+  {
+    "technology": "DSPy",
+    "assessment": {
+      "relevant": true,
+      "quadrant": "tools & techniques",
+      "ring": "assess",
+      "confidence": "low",
+      "headline": "Still only planned for the prompt optimiser, and Longview has nothing recent: stays in assess.",
+      "rationale": "The only event is a 2024 interview. Nothing argues for or against moving it.",
+      "citations": [{ "eventId": 9567, "why": "background (2024)" }],
+      "watch": "A prompt-optimiser spike with results against the evaluation set."
+    },
+    "searches": []
+  },
+  {
+    "technology": "GPT-4o",
+    "assessment": {
+      "relevant": true,
+      "quadrant": "models",
+      "ring": "retire",
+      "confidence": "high",
+      "headline": "OpenAI retired GPT-4o from ChatGPT in January and the model is two generations old; it only runs the deprecated FAQ bot. Retire it.",
+      "rationale": "GPT-5 shipped in August 2025 and OpenAI retired GPT-4o from ChatGPT in January 2026. The only user is the Legacy FAQ bot, which is already marked deprecated, so the radar should say what the model already says: move off it. This is a jump from adopt, so it is worth a word before approving.",
+      "citations": [
+        { "eventId": 1557, "why": "retired from ChatGPT, January 2026" },
+        { "eventId": 29427, "why": "successor GPT-5 released, August 2025" }
+      ],
+      "watch": "An API retirement date from OpenAI; set a date for moving the opening-hours and store-locator answers."
+    },
+    "searches": ["dossier: GPT-5"]
+  },
+  {
+    "technology": "Java",
+    "assessment": {
+      "relevant": false,
+      "quadrant": "platforms",
+      "ring": "adopt",
+      "confidence": "low",
+      "headline": "Longview only mentions Java in passing (SDK lists, a code benchmark); nothing about Java itself.",
+      "rationale": "",
+      "citations": [],
+      "watch": ""
+    },
+    "searches": []
+  },
+  {
+    "technology": "LangChain",
+    "assessment": {
+      "relevant": true,
+      "quadrant": "frameworks",
+      "ring": "adopt",
+      "confidence": "medium",
+      "headline": "Still mainstream and still evolving; nothing in Longview argues for moving it.",
+      "rationale": "OpenTelemetry's GenAI conventions use LangChain as a reference scenario, and vendors are publishing LangChain harness profiles for their models. There are no deprecations or incidents.",
+      "citations": [
+        { "eventId": 25511, "why": "reference scenario in OpenTelemetry GenAI conventions" },
+        { "eventId": 3129, "why": "vendors building LangChain Deep Agents profiles" }
+      ],
+      "watch": "Whether new agent work keeps landing in LangGraph instead; LangChain may become just the retrieval layer."
+    },
+    "searches": []
+  },
+  {
+    "technology": "LangGraph",
+    "assessment": {
+      "relevant": true,
+      "quadrant": "frameworks",
+      "ring": "adopt",
+      "confidence": "medium",
+      "headline": "It runs every live conversation and the evidence on graph-structured agents is good: move it to adopt.",
+      "rationale": "Research this autumn found agents built with structured graph frameworks such as LangGraph more reliable, and OpenTelemetry's GenAI conventions use a LangGraph agent node in their reference workflow. With the whole orchestrator on it, trial understates our dependence.",
+      "citations": [
+        { "eventId": 5676, "why": "graph-structured agents measured as more reliable" },
+        { "eventId": 25511, "why": "LangGraph node in OpenTelemetry's reference workflow" }
+      ],
+      "watch": "Lock-in to the LangChain company's hosted services; reliability numbers from our own traces."
+    },
+    "searches": []
+  },
+  {
+    "technology": "Llama 4",
+    "assessment": {
+      "relevant": true,
+      "quadrant": "models",
+      "ring": "hold",
+      "confidence": "medium",
+      "headline": "Meta's open-weight effort has moved to Muse: Muse Spark Open shipped this month. Don't start the on-prem option on Llama 4.",
+      "rationale": "Llama 4 drew criticism over its Chatbot Arena results, and Meta has since released the Muse family, including Muse Spark Open, an open-weight frontier model, on 15 October. The on-prem inference app is still only planned, so this is the moment to change the plan.",
+      "citations": [
+        { "eventId": 2970, "why": "Chatbot Arena criticism" },
+        { "eventId": 33310, "why": "Muse Spark Open, open weights, October 2026" },
+        { "eventId": 2047, "why": "Muse Glimmer: Meta's open, local models" }
+      ],
+      "watch": "Muse Spark Open's licence terms and whether vLLM supports it; it is the candidate to assess instead."
+    },
+    "searches": ["Meta Muse model release"]
+  },
+  {
+    "technology": "Model Context Protocol",
+    "assessment": {
+      "relevant": true,
+      "quadrant": "standards",
+      "ring": "adopt",
+      "confidence": "high",
+      "headline": "MCP is now a foundation-governed standard with a stable spec and SDKs, and it carries every tool call: adopt.",
+      "rationale": "Anthropic donated MCP to the Agentic AI Foundation, the 2026-07-28 spec and SDK 2.2.0 have shipped, and a study of 177,000 agent tools shows how widely it is used. The one caution is security in the SDKs: a high-severity OAuth flaw in the TypeScript SDK was fixed this month, so keep SDKs patched.",
+      "citations": [
+        { "eventId": 6112, "why": "donated to the Agentic AI Foundation" },
+        { "eventId": 2015, "why": "2026-07-28 specification" },
+        { "eventId": 19709, "why": "SDK 2.2.0" },
+        { "eventId": 6116, "why": "177,000 agent tools: broad adoption" },
+        { "eventId": 27892, "why": "caution: OAuth flaw in the TypeScript SDK, patched" }
+      ],
+      "watch": "Further SDK vulnerabilities; agent-to-tool failure modes (tool calls that succeed while workflows fail)."
+    },
+    "searches": ["MCP TypeScript SDK vulnerability"]
+  },
+  {
+    "technology": "NeMo Guardrails",
+    "assessment": {
+      "relevant": true,
+      "quadrant": "tools & techniques",
+      "ring": "trial",
+      "confidence": "low",
+      "headline": "Longview has nothing on it either way; it stays in trial.",
+      "rationale": "No events at all, so no reason to move it. That silence is itself worth noticing for something that guards every answer.",
+      "citations": [],
+      "watch": "Add NeMo Guardrails releases to Longview's sources so the next review has something to go on."
+    },
+    "searches": []
+  },
+  {
+    "technology": "Ollama",
+    "assessment": {
+      "relevant": true,
+      "quadrant": "tools & techniques",
+      "ring": "assess",
+      "confidence": "medium",
+      "headline": "Fine for local experiments, but malware is now hunting exposed Ollama servers: keep it in assess and keep it on localhost.",
+      "rationale": "The PoeLLM campaign has infected over 3,000 servers since April, mainly open-source AI servers such as Ollama and LiteLLM. Local-first agent work on Ollama is improving, but the incident argues against widening its use.",
+      "citations": [
+        { "eventId": 28554, "why": "PoeLLM malware targets Ollama servers" },
+        { "eventId": 24558, "why": "local-first agent harnesses improving" }
+      ],
+      "watch": "Any Ollama port reachable beyond a developer's own machine."
+    },
+    "searches": []
+  },
+  {
+    "technology": "OpenAI Agents SDK",
+    "assessment": {
+      "relevant": true,
+      "quadrant": "frameworks",
+      "ring": "assess",
+      "confidence": "low",
+      "headline": "The agent workbench uses it alongside the Claude Agent SDK, which looks like an experiment: assess, but Longview has no events to support placing it.",
+      "rationale": "Longview knows the name but holds no events. Two agent SDKs in one app is worth a decision of its own.",
+      "citations": [],
+      "watch": "Which SDK the workbench settles on."
+    },
+    "searches": []
+  },
+  {
+    "technology": "OpenTelemetry",
+    "assessment": {
+      "relevant": true,
+      "quadrant": "tools & techniques",
+      "ring": "adopt",
+      "confidence": "high",
+      "headline": "The GenAI semantic conventions are moving fast and cover our frameworks; it already traces every conversation. Adopt.",
+      "rationale": "Busy GenAI conventions work since August (workflow spans, a main-agent entity, usage accounting), with reference scenarios for LangChain, LangGraph and A2A, and 26 mentions in the last 30 days. It is live in the orchestrator and in observability.",
+      "citations": [
+        { "eventId": 25511, "why": "workflow spans and LangChain scenarios" },
+        { "eventId": 25582, "why": "gen_ai.main_agent entity" },
+        { "eventId": 38204, "why": "usage accounting refined, October 2026" }
+      ],
+      "watch": "The GenAI conventions leaving experimental status; renamed attributes will break dashboards."
+    },
+    "searches": []
+  },
+  {
+    "technology": "pgvector",
+    "assessment": {
+      "relevant": true,
+      "quadrant": "platforms",
+      "ring": "trial",
+      "confidence": "medium",
+      "headline": "AWS now uses Aurora with pgvector in its own reference architectures: move it to trial for the planned embeddings store.",
+      "rationale": "An AWS architecture blog this week uses Amazon Aurora with pgvector for reference data in an agentic workflow. That is enough to start real work on the embeddings store, not enough to replace the vector index yet.",
+      "citations": [{ "eventId": 38149, "why": "Aurora + pgvector in an AWS reference architecture" }],
+      "watch": "Recall and latency against Pinecone on our articles; then decide the vector index."
+    },
+    "searches": []
+  },
+  {
+    "technology": "Pinecone",
+    "assessment": {
+      "relevant": true,
+      "quadrant": "platforms",
+      "ring": "adopt",
+      "confidence": "low",
+      "headline": "Longview has nothing on Pinecone; it stays in adopt while pgvector is trialled.",
+      "rationale": "No events. The pgvector trial is the thing that could move it.",
+      "citations": [],
+      "watch": "The pgvector comparison; Pinecone pricing changes."
+    },
+    "searches": []
+  },
+  {
+    "technology": "PostgreSQL",
+    "assessment": {
+      "relevant": true,
+      "quadrant": "platforms",
+      "ring": "adopt",
+      "confidence": "medium",
+      "headline": "Not on the radar yet; it should enter at adopt. OpenAI runs ChatGPT on it at huge scale and Google has added vector search to AlloyDB.",
+      "rationale": "OpenAI scaled PostgreSQL to serve 800 million ChatGPT users, and AlloyDB for PostgreSQL now offers high-performance vector search. For the planned embeddings store, PostgreSQL itself is the safe part of the plan.",
+      "citations": [
+        { "eventId": 1542, "why": "PostgreSQL behind 800 million ChatGPT users" },
+        { "eventId": 19665, "why": "vector search in AlloyDB for PostgreSQL" }
+      ],
+      "watch": "Nothing AI-specific; general PostgreSQL lifecycle is for the platform team's radar."
+    },
+    "searches": []
+  },
+  {
+    "technology": "Qwen",
+    "assessment": {
+      "relevant": true,
+      "quadrant": "models",
+      "ring": "assess",
+      "confidence": "medium",
+      "headline": "Qwen ships open-weight models every few weeks, and Qwen3.8-Flash-Next previews the next architecture: put it in assess for the on-prem option.",
+      "rationale": "Frequent open-weight releases, from small specialised models to a multimodal mixture-of-experts preview, make Qwen a serious on-prem candidate. Provenance and data-handling questions mean assess, not trial.",
+      "citations": [
+        { "eventId": 2158, "why": "Qwen3.8-Flash-Next open weights, August 2026" },
+        { "eventId": 15228, "why": "Qwen 3.8 Omni Flash, September 2026" }
+      ],
+      "watch": "Licence terms and a provenance review before any production data touches it."
+    },
+    "searches": []
+  },
+  {
+    "technology": "React",
+    "assessment": {
+      "relevant": false,
+      "quadrant": "platforms",
+      "ring": "adopt",
+      "confidence": "low",
+      "headline": "Longview's \"React\" is ReAct, the agent prompting pattern, plus Shopify dropping React Native: nothing about React for the web.",
+      "rationale": "",
+      "citations": [],
+      "watch": ""
+    },
+    "searches": []
+  },
+  {
+    "technology": "Semantic Kernel",
+    "assessment": {
+      "relevant": true,
+      "quadrant": "frameworks",
+      "ring": "hold",
+      "confidence": "low",
+      "headline": "Only the deprecated FAQ bot uses it, and Microsoft has pointed new work at Microsoft Agent Framework, but Longview holds no events to show it.",
+      "rationale": "Longview knows Microsoft Agent Framework by name but has no events about it or Semantic Kernel, so the move can't be evidenced here. Hold reflects how we use it: nothing new.",
+      "citations": [],
+      "watch": "Add Microsoft's agent framework announcements to Longview's sources."
+    },
+    "searches": ["Semantic Kernel Microsoft Agent Framework", "dossier: Microsoft Agent Framework"]
+  },
+  {
+    "technology": "TypeScript",
+    "assessment": {
+      "relevant": false,
+      "quadrant": "platforms",
+      "ring": "adopt",
+      "confidence": "low",
+      "headline": "Longview mentions TypeScript only as the language of SDKs (including an MCP SDK flaw); nothing about TypeScript itself.",
+      "rationale": "",
+      "citations": [],
+      "watch": ""
+    },
+    "searches": []
+  },
+  {
+    "technology": "vLLM",
+    "assessment": {
+      "relevant": true,
+      "quadrant": "platforms",
+      "ring": "assess",
+      "confidence": "medium",
+      "headline": "Very active, and the obvious engine for on-prem inference, but a steady run of CVEs, including a cross-user data leak, means it stays in assess.",
+      "rationale": "vLLM is heavily discussed (41 mentions in 30 days) and keeps getting faster, but since July Longview has recorded more than a dozen vulnerabilities, among them a cross-user data leak and an SSRF with local file read. Running it ourselves means owning that patch cadence.",
+      "citations": [
+        { "eventId": 23206, "why": "cross-user data leak (CVE)" },
+        { "eventId": 23207, "why": "SSRF and local file read (CVE)" },
+        { "eventId": 1955, "why": "native-speed transformers backend" }
+      ],
+      "watch": "Months without a high-severity CVE; a support contract or hardened distribution."
+    },
+    "searches": []
+  }
+]

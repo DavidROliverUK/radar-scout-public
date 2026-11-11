@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1060" viewBox="0 0 1500 1060" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">
+<title>radar-scout architecture</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2430"/></marker>
+  <marker id="arrm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d6675"/></marker>
+</defs>
+<rect width="1500" height="1060" fill="#ffffff"/>
+<text x="40" y="52" font-size="26" fill="#1f2430" text-anchor="start" font-weight="600">radar-scout: the whole system</text>
+<text x="40" y="80" font-size="15" fill="#5d6675" text-anchor="start" font-weight="400">An agent proposes; people decide. Every service talks over MCP or REST with a bearer token; nothing writes to the architecture model without a person's tick.</text>
+<rect x="40" y="118" width="300" height="150" rx="14" fill="#eef0f3"/>
+<text x="58" y="146" font-size="14.5" fill="#1f2430" text-anchor="start" font-weight="600">Public sources</text>
+<text x="58" y="168" font-size="14.5" fill="#1f2430" text-anchor="start" font-weight="400">release notes, blogs and changelogs</text>
+<text x="58" y="190" font-size="14.5" fill="#1f2430" text-anchor="start" font-weight="400">security advisories, CVE feeds</text>
+<text x="58" y="212" font-size="14.5" fill="#1f2430" text-anchor="start" font-weight="400">regulators, trade press, arXiv</text>
+<g>
+<rect x="420" y="112" width="420" height="210" rx="14" fill="#ffffff" stroke="#b26b12" stroke-width="2"/>
+<rect x="420" y="112" width="420" height="54" rx="14" fill="#b26b12"/>
+<rect x="420" y="152" width="420" height="14" fill="#b26b12"/>
+<text x="438" y="137" font-size="19" fill="#fff" text-anchor="start" font-weight="600">Longview</text>
+<text x="438" y="157" font-size="13" fill="#ffffffd9" text-anchor="start" font-weight="400">AI-industry intelligence · Postgres + pgvector · MCP</text>
+<text x="438" y="194" font-size="14.5" fill="#1f2430" text-anchor="start" font-weight="400">Ingests every 2 hours; extracts dated events</text>
+<text x="438" y="215" font-size="14.5" fill="#1f2430" text-anchor="start" font-weight="400">(releases, deprecations, incidents, regulation)</text>
+<text x="438" y="236" font-size="14.5" fill="#1f2430" text-anchor="start" font-weight="400">with a significance score from 0 to 1,</text>
+<text x="438" y="257" font-size="14.5" fill="#1f2430" text-anchor="start" font-weight="400">entity dossiers and trends.</text>
+<text x="438" y="278" font-size="14.5" fill="#1f2430" text-anchor="start" font-weight="400">Daily brief, Friday deep dive and research digest.</text>
+</g>
+<g>
+<rect x="1040" y="112" width="420" height="168" rx="14" fill="#ffffff" stroke="#c15f3c" stroke-width="2"/>
+<rect x="1040" y="112" width="420" height="54" rx="14" fill="#c15f3c"/>
+<rect x="1040" y="152" width="420" height="14" fill="#c15f3c"/>
+<text x="1058" y="137" font-size="19" fill="#fff" text-anchor="start" font-weight="600">Claude, the judge</text>
+<text x="1058" y="157" font-size="13" fill="#ffffffd9" text-anchor="start" font-weight="400">claude-opus-5-5 · adaptive thinking</text>
+<text x="1058" y="194" font-size="14.5" fill="#1f2430" text-anchor="start" font-weight="400">One conversation per technology; up to four</text>
+<text x="1058" y="215" font-size="14.5" fill="#1f2430" text-anchor="start" font-weight="400">Longview searches, then a strict assessment.</text>
+<text x="1058" y="236" font-size="14.5" fill="#1f2430" text-anchor="start" font-weight="400">Or Claude in Amazon Bedrock for landscapes</text>
+<text x="1058" y="257" font-size="14.5" fill="#1f2430" text-anchor="start" font-weight="400">that must stay in your own cloud account.</text>
+</g>
+<rect x="1010" y="322" width="330" height="54" rx="12" fill="#fff" stroke="#c15f3c" stroke-width="2"/>
+<text x="1026" y="344" font-size="14.5" fill="#c15f3c" text-anchor="start" font-weight="600">AI gateway · LiteLLM on Railway</text>
+<text x="1026" y="364" font-size="12.5" fill="#5d6675" text-anchor="start" font-weight="400">Anthropic pass-through: one key + budget per app</text>
+<g>
+<rect x="40" y="400" width="360" height="230" rx="14" fill="#ffffff" stroke="#2f6fb0" stroke-width="2"/>
+<rect x="40" y="400" width="360" height="54" rx="14" fill="#2f6fb0"/>
+<rect x="40" y="440" width="360" height="14" fill="#2f6fb0"/>
+<text x="58" y="425" font-size="19" fill="#fff" text-anchor="start" font-weight="600">Floe</text>
+<text x="58" y="445" font-size="13" fill="#ffffffd9" text-anchor="start" font-weight="400">C4 architecture model · REST + MCP</text>
+<text x="58" y="482" font-size="14.5" fill="#1f2430" text-anchor="start" font-weight="400">Systems and their status</text>
+<text x="58" y="503" font-size="14.5" fill="#1f2430" text-anchor="start" font-weight="400">(live, planned, deprecated).</text>
+<text x="58" y="524" font-size="14.5" fill="#1f2430" text-anchor="start" font-weight="400">Which technologies each one uses.</text>
+<text x="58" y="545" font-size="14.5" fill="#1f2430" text-anchor="start" font-weight="400">The landscape's radar: one ring each.</text>
+<text x="58" y="566" font-size="14.5" fill="#1f2430" text-anchor="start" font-weight="400">Security guidance ratings.</text>
+<text x="58" y="587" font-size="14.5" fill="#1f2430" text-anchor="start" font-weight="400">Decision records.</text>
+</g>
+<rect x="510" y="392" width="480" height="300" rx="18" fill="#f5f1fc" stroke="#6b46c1" stroke-width="2.5"/>
+<text x="534" y="428" font-size="22" fill="#6b46c1" text-anchor="start" font-weight="600">radar-scout</text>
+<text x="534" y="451" font-size="13" fill="#5d6675" text-anchor="start" font-weight="400">bun + TypeScript · Railway cron jobs · Amsterdam</text>
+<rect x="534" y="468" width="205" height="101" rx="10" fill="#fff" stroke="#6b46c1" stroke-opacity="0.45"/><text x="548" y="492" font-size="15" fill="#1f2430" text-anchor="start" font-weight="600" font-family="'IBM Plex Mono', Menlo, monospace">review</text><text x="548" y="514" font-size="13.5" fill="#5d6675" text-anchor="start" font-weight="400">Fridays 07:00 UTC</text>
+<text x="548" y="533" font-size="13.5" fill="#5d6675" text-anchor="start" font-weight="400">gather → judge → check</text>
+<text x="548" y="552" font-size="13.5" fill="#5d6675" text-anchor="start" font-weight="400">→ write up → publish</text>
+<rect x="757" y="468" width="210" height="101" rx="10" fill="#fff" stroke="#6b46c1" stroke-opacity="0.45"/><text x="771" y="492" font-size="15" fill="#1f2430" text-anchor="start" font-weight="600" font-family="'IBM Plex Mono', Menlo, monospace">watch</text><text x="771" y="514" font-size="13.5" fill="#5d6675" text-anchor="start" font-weight="400">Fridays 07:30 UTC</text>
+<text x="771" y="533" font-size="13.5" fill="#5d6675" text-anchor="start" font-weight="400">last 8 days of serious news</text>
+<text x="771" y="552" font-size="13.5" fill="#5d6675" text-anchor="start" font-weight="400">triaged in code</text>
+<rect x="534" y="590" width="205" height="82" rx="10" fill="#fff" stroke="#6b46c1" stroke-opacity="0.45"/><text x="548" y="614" font-size="15" fill="#1f2430" text-anchor="start" font-weight="600" font-family="'IBM Plex Mono', Menlo, monospace">apply</text><text x="548" y="636" font-size="13.5" fill="#5d6675" text-anchor="start" font-weight="400">run by a person,</text>
+<text x="548" y="655" font-size="13.5" fill="#5d6675" text-anchor="start" font-weight="400">never by a cron</text>
+<rect x="757" y="590" width="210" height="82" rx="10" fill="#6b46c1"/>
+<text x="771" y="614" font-size="15" fill="#fff" text-anchor="start" font-weight="600">The checks (code)</text>
+<text x="771" y="636" font-size="13.5" fill="#ffffffe0" text-anchor="start" font-weight="400">citations must be events it saw;</text>
+<text x="771" y="655" font-size="13.5" fill="#ffffffe0" text-anchor="start" font-weight="400">a ring change needs ≥ 1</text>
+<g>
+<rect x="1100" y="400" width="360" height="230" rx="14" fill="#ffffff" stroke="#2f855a" stroke-width="2"/>
+<rect x="1100" y="400" width="360" height="54" rx="14" fill="#2f855a"/>
+<rect x="1100" y="440" width="360" height="14" fill="#2f855a"/>
+<text x="1118" y="425" font-size="19" fill="#fff" text-anchor="start" font-weight="600">DO Notes</text>
+<text x="1118" y="445" font-size="13" fill="#ffffffd9" text-anchor="start" font-weight="400">Markdown knowledge base (was Commonplace) · MCP</text>
+<text x="1118" y="482" font-size="14.5" fill="#1f2430" text-anchor="start" font-weight="400">Review notes, one Approve box</text>
+<text x="1118" y="503" font-size="14.5" fill="#1f2430" text-anchor="start" font-weight="400">per proposed change.</text>
+<text x="1118" y="524" font-size="14.5" fill="#1f2430" text-anchor="start" font-weight="400">A history note per technology.</text>
+<text x="1118" y="545" font-size="14.5" fill="#1f2430" text-anchor="start" font-weight="400">Alert notes and the alert ledger.</text>
+<text x="1118" y="566" font-size="14.5" fill="#1f2430" text-anchor="start" font-weight="400">Read back by the next review,</text>
+<text x="1118" y="587" font-size="14.5" fill="#1f2430" text-anchor="start" font-weight="400">so the radar remembers why.</text>
+</g>
+<rect x="510" y="800" width="480" height="200" rx="14" fill="#ffffff" stroke="#4a5568" stroke-width="2"/>
+<text x="530" y="832" font-size="19" fill="#4a5568" text-anchor="start" font-weight="600">The radar site</text>
+<text x="530" y="860" font-size="14.5" fill="#1f2430" text-anchor="start" font-weight="400">GitHub contents API → the repo's pages branch:</text>
+<text x="530" y="881" font-size="14.5" fill="#1f2430" text-anchor="start" font-weight="400">one HTML page per review, radars.json, index.html</text>
+<text x="530" y="902" font-size="14.5" fill="#1f2430" text-anchor="start" font-weight="400">and "How this radar works".</text>
+<text x="530" y="923" font-size="14.5" fill="#1f2430" text-anchor="start" font-weight="400">A Railway static site serves it (not indexed).</text>
+<text x="530" y="944" font-size="14.5" fill="#1f2430" text-anchor="start" font-weight="400">Animated radar + tabs · Why panels with every source · search.</text>
+<circle cx="1250" cy="830" r="20" fill="none" stroke="#1f2430" stroke-width="2.2"/><path d="M1214,900 q36,-62 72,0" fill="none" stroke="#1f2430" stroke-width="2.2"/>
+<text x="1250" y="928" font-size="15" fill="#1f2430" text-anchor="middle" font-weight="600">Architect / review board</text>
+<text x="1250" y="948" font-size="13.5" fill="#5d6675" text-anchor="middle" font-weight="400">reads the evidence, ticks Approve</text>
+<circle cx="240" cy="830" r="20" fill="none" stroke="#1f2430" stroke-width="2.2"/><path d="M204,900 q36,-62 72,0" fill="none" stroke="#1f2430" stroke-width="2.2"/>
+<text x="240" y="928" font-size="15" fill="#1f2430" text-anchor="middle" font-weight="600">Anyone</text>
+<text x="240" y="948" font-size="13.5" fill="#5d6675" text-anchor="middle" font-weight="400">browses the radar and its sources</text>
+<path d="M340,193 L416,193" fill="none" stroke="#1f2430" stroke-width="1.8" marker-end="url(#arr)"/>
+<text x="378" y="184" font-size="13.5" fill="#1f2430" text-anchor="middle" font-weight="400">feeds</text>
+<path d="M630,326 L630,388" fill="none" stroke="#1f2430" stroke-width="1.8" marker-end="url(#arr)"/>
+<text x="572" y="352" font-size="13.5" fill="#1f2430" text-anchor="middle" font-weight="400">profiles, events,</text>
+<text x="572" y="370" font-size="13.5" fill="#1f2430" text-anchor="middle" font-weight="400">searches (MCP)</text>
+<path d="M940,388 L940,349 L1006,349" fill="none" stroke="#1f2430" stroke-width="1.8" marker-end="url(#arr)" marker-start="url(#arr)"/>
+
+<text x="858" y="342" font-size="13.5" fill="#1f2430" text-anchor="middle" font-weight="400">briefing ⇄</text>
+<text x="858" y="359" font-size="13.5" fill="#1f2430" text-anchor="middle" font-weight="400">assessment</text>
+<path d="M1260,318 L1260,284" fill="none" stroke="#1f2430" stroke-width="1.8" marker-end="url(#arr)" marker-start="url(#arr)"/>
+
+<path d="M404,500 L506,500" fill="none" stroke="#1f2430" stroke-width="1.8" marker-end="url(#arr)"/>
+
+<text x="455" y="488" font-size="13.5" fill="#1f2430" text-anchor="middle" font-weight="400">landscape</text>
+<path d="M994,560 L1096,560" fill="none" stroke="#1f2430" stroke-width="1.8" marker-end="url(#arr)"/>
+
+<text x="1045" y="548" font-size="13.5" fill="#1f2430" text-anchor="middle" font-weight="400">notes</text>
+<path d="M1096,600 L994,600" fill="none" stroke="#5d6675" stroke-width="1.8" marker-end="url(#arr)"/>
+
+<text x="1045" y="620" font-size="13.5" fill="#5d6675" text-anchor="middle" font-weight="400">history</text>
+<path d="M800,696 L800,796" fill="none" stroke="#1f2430" stroke-width="1.8" marker-end="url(#arr)"/>
+<text x="812" y="776" font-size="13.5" fill="#1f2430" text-anchor="start" font-weight="400">radar page (Bearer token,</text>
+<text x="812" y="794" font-size="13.5" fill="#1f2430" text-anchor="start" font-weight="400">never in a URL)</text>
+<path d="M1250,810 L1250,634" fill="none" stroke="#1f2430" stroke-width="1.8" marker-end="url(#arr)"/>
+<text x="1262" y="726" font-size="13.5" fill="#1f2430" text-anchor="start" font-weight="400">tick Approve</text>
+<path d="M1218,812 L1218,748 L640,748 L640,676" fill="none" stroke="#1f2430" stroke-width="1.8" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+
+<text x="1010" y="740" font-size="13.5" fill="#1f2430" text-anchor="start" font-weight="400">runs apply</text>
+<path d="M530,660 L460,660 L460,600 L404,600" fill="none" stroke="#2f6fb0" stroke-width="1.8" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+
+<text x="395" y="660" font-size="13.5" fill="#2f6fb0" text-anchor="end" font-weight="400">approved rings +</text>
+<text x="395" y="678" font-size="13.5" fill="#2f6fb0" text-anchor="end" font-weight="400">decision records</text>
+<path d="M284,870 L506,870" fill="none" stroke="#5d6675" stroke-width="1.8" marker-end="url(#arr)"/>
+
+<text x="395" y="858" font-size="13.5" fill="#5d6675" text-anchor="middle" font-weight="400">reads</text>
+<text x="40" y="1016" font-size="13.5" fill="#5d6675" text-anchor="start" font-weight="400">Solid arrows run on the Friday schedule. Dashed arrows happen only after a person approves.</text>
+<text x="40" y="1038" font-size="13.5" fill="#5d6675" text-anchor="start" font-weight="400">While developing it, I run reviews by hand in a Claude Code session on a Claude subscription instead: same briefings, same checks, a judgements file in place of the API.</text>
+</svg>

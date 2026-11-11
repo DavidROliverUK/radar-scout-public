@@ -1,0 +1,22 @@
+{
+  "license": "MIT",
+  "name": "radar-scout",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "scout": "bun src/cli.ts",
+    "secrets": "bun scripts/secrets.ts",
+    "rerun": "bun scripts/rerun-review.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@anthropic-ai/bedrock-sdk": "^1.1.0",
+    "@anthropic-ai/sdk": "^1.2.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.4",
+    "typescript": "^7.0.2"
+  }
+}

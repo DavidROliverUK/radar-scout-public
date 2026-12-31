@@ -6,7 +6,7 @@ An agent that keeps an architecture's **technology radar** honest. It brings thr
 |---|---|---|
 | **The estate** | Floe, a C4 architecture modelling tool | What the landscape uses, where, and the ring each technology is in now |
 | **The outside world** | Longview, an AI-industry intelligence service | What has happened to each technology: releases, deprecations, incidents, regulation |
-| **The reasoning** | [DO Notes](https://github.com/DavidROliverBA/DO-Notes) (formerly Commonplace), a Markdown knowledge base | The review to approve, and each technology's history across reviews |
+| **The reasoning** | [DO Notes](https://github.com/DavidROliverUK/DO-Notes) (formerly Commonplace), a Markdown knowledge base | The review to approve, and each technology's history across reviews |
 
 ```mermaid
 flowchart LR
